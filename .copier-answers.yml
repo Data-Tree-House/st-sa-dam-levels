@@ -1,0 +1,12 @@
+# Changes here will be overwritten by Copier
+_commit: a1d40d8
+_src_path: gh:/data-tree-house/py-template
+include_pytests: true
+is_streamlit_app: true
+library_installs:
+- python-dotenv
+project_author: Johandielangman
+project_description: An outlook on the South African Dam Data
+project_name: Dam Dashboard
+project_slug: dam_dashboard
+pytest_plugins: []

@@ -1,0 +1,22 @@
+[project]
+name = "dam_dashboard"
+version = "0.1.0"
+description = "An outlook on the South African Dam Data"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "streamlit>=1.52.0,<2.0.0",
+    "Authlib>=1.6.9,<2.0.0",
+    "python-dotenv>=1.2.2,<2.0.0",
+    "folium>=0.19.4,<1.0.0",
+    "streamlit-folium>=0.24.0,<1.0.0",
+    "plotly>=5.0.0,<6.0.0",
+    "loguru",
+    "pymongo",
+]
+
+# uv sync --dev
+[dependency-groups]
+lint = ["pre-commit"]
+test = ["pytest", "pytest-cov", "pytest-pretty"]
+dev = [{ include-group = "test" }, { include-group = "lint" }]
